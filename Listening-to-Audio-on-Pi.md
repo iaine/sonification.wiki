@@ -1,0 +1,1 @@
+Audio is available via the USB not the 3.5 mm jack. That is Audio out only. 
